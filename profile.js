@@ -8,8 +8,8 @@ window.PROFILE = {
   github: 'https://github.com/issxu',
   scholar: 'https://scholar.google.com/citations?hl=en&user=xwB7lCkAAAAJ',
   introduction: {
-    en: 'I am a Master’s student in Data Science at the <a href="https://www.um.edu.mo/" target="_blank" rel="noopener">University of Macau</a>, advised by <a href="https://zdzheng.xyz/" target="_blank" rel="noopener">Zhedong Zheng</a>. I expect to graduate in June 2027. Previously, I received my bachelor’s degree in Computer Science and Technology from <a href="https://www.hbut.edu.cn/" target="_blank" rel="noopener">Hubei University of Technology</a> in 2025.',
-    zh: '我目前在<a href="https://www.um.edu.mo/" target="_blank" rel="noopener">澳门大学</a>攻读数据科学硕士学位，师从<a href="https://zdzheng.xyz/" target="_blank" rel="noopener">郑哲东（Zhedong Zheng）</a>，预计于 2027 年 6 月毕业。此前，我于 2025 年在<a href="https://www.hbut.edu.cn/" target="_blank" rel="noopener">湖北工业大学</a>获得计算机科学与技术学士学位。'
+    en: 'I am a Master’s student in Data Science at the <a href="https://www.um.edu.mo/" target="_blank" rel="noopener">University of Macau</a>, advised by <a href="https://zdzheng.xyz/" target="_blank" rel="noopener">Zhedong Zheng</a>. I expect to graduate in June 2027.',
+    zh: '我目前在<a href="https://www.um.edu.mo/" target="_blank" rel="noopener">澳门大学</a>攻读数据科学硕士学位，师从<a href="https://zdzheng.xyz/" target="_blank" rel="noopener">郑哲东（Zhedong Zheng）</a>，预计于 2027 年 6 月毕业。'
   },
   interests: {
     en: 'My research interests lie in <strong>multimodal learning</strong> and <strong>visual reasoning</strong>.',
@@ -17,7 +17,7 @@ window.PROFILE = {
   },
   news: [
     { date: '2026', en: '<strong>RuleForge</strong>, our work on inferring and instantiating latent visual rules as executable programs, is under review.', zh: '<strong>RuleForge</strong>：将潜在视觉规则推断并实例化为可执行程序，论文在投。' },
-    { date: '2026', en: 'My first-author work on generative causal intervention for pedestrian anomaly behavior retrieval appears in <strong>Findings of EMNLP 2026</strong>.', zh: '第一作者工作：基于生成式因果干预的行人异常行为检索，发表于 <strong>Findings of EMNLP 2026</strong>。' },
+    { date: '2026', en: 'My first-author work on generative causal intervention for pedestrian anomaly behavior retrieval appears in <strong>EMNLP 2026</strong>.', zh: '第一作者工作：基于生成式因果干预的行人异常行为检索，发表于 <strong>EMNLP 2026</strong>。' },
     { date: '2025.08', en: 'I started my Master’s studies in Data Science at the <strong>University of Macau</strong>.', zh: '进入<strong>澳门大学</strong>攻读数据科学硕士学位。' }
   ],
   research: [
@@ -50,7 +50,7 @@ window.PROFILE = {
       id: 'causal-intervention', type: 'publication', image: 'assets/figure1.png',
       imageAlt: { en: 'Figure from the causal intervention paper, showing narrative style bias, visual context confounding, and the proposed approach', zh: '因果干预论文图：叙述风格偏差、视觉场景混淆因素与本文方法' },
       title: 'Causal Intervention with LMMs: Generative Text Facilitates Fine-Grained Pedestrian Anomaly Behavior Retrieval',
-      venue: { en: 'Findings of EMNLP 2026', zh: 'Findings of EMNLP 2026' },
+      venue: { en: 'EMNLP 2026', zh: 'EMNLP 2026' },
       authors: { en: 'Weifeng Xu, Shaofei Huang, Yaxiong Wang, Zhedong Zheng', zh: 'Weifeng Xu, Shaofei Huang, Yaxiong Wang, Zhedong Zheng' },
       period: { en: 'Jan – May 2026', zh: '2026.01 – 2026.05' },
       summary: {
@@ -73,8 +73,7 @@ window.PROFILE = {
     }
   ],
   education: [
-    { university: { en: 'University of Macau', zh: '澳门大学' }, url: 'https://www.um.edu.mo/', degree: { en: 'Master’s student in Data Science', zh: '数据科学 · 硕士在读' }, dates: { en: 'Aug 2025 – Jun 2027 (expected)', zh: '2025.08 – 2027.06（预计）' } },
-    { university: { en: 'Hubei University of Technology', zh: '湖北工业大学' }, url: 'https://www.hbut.edu.cn/', degree: { en: 'Bachelor’s degree in Computer Science and Technology', zh: '计算机科学与技术 · 本科' }, dates: { en: 'Sep 2021 – Jun 2025', zh: '2021.09 – 2025.06' } }
+    { university: { en: 'University of Macau', zh: '澳门大学' }, url: 'https://www.um.edu.mo/', degree: { en: 'Master’s student in Data Science', zh: '数据科学 · 硕士在读' }, dates: { en: 'Aug 2025 – Jun 2027 (expected)', zh: '2025.08 – 2027.06（预计）' } }
   ],
   experience: {
     company: { en: 'Ming Yuan Cloud Group', zh: '明源云集团' },
